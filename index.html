@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>tienda de celulares</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>..
+	 <div class="encabezado">
+		<img src="venta de celulares.png"width="900"height="400px"> 
+	</div>
+		<div class="menu">
+			<a href="index.html">Compras</a> 
+			<a href="productos.html">Productos</a> 
+			<a href="ofertas.html">Ofertas</a> 
+			<a href="nosotros.html">Nosotros</a> 
+			<a href="contacto.html">Contacto</a>
+		</div>
+    <div class="titulo">
+        <p>Tu tienda de tecnología favorita</p>
+    </div>
+
+		<h1>Nuestros productos</h1>
+		<h2>conoce nuestros productos</h2>
+    <div class="productos">
+
+        <div class="producto">
+               <img src="samsung.jpg""width="78%"height="220px">
+            <h3>samsung </h3>
+            <p>celular de buena calidad.</p>
+            <p>Precio: $1.000.000</p> 
+            <button onclick="comprar('xiaomij', 1000000)">Comprar</button>
+        </div>
+
+        <div class="producto">
+             <img src="xiaomij.jpg"width="78%"height="220px">
+            <h3>xiaomi</h3>
+            <p>Celular moderno y bonito.</p>
+            <p>Precio: $900.000</p>
+            <button onclick="comprar('samsung' , 900000)">Comprar</button>
+        </div>
+
+        <div class="producto">
+                   <img src="celulares.jpg"width="78%"height="220px">
+            <h3>celular</h3>
+            <p>Ideal para estudiar.</p>
+            <p>Precio: $1.800.000</p>
+            <button onclick="comprar('vivo', 1800000)">Comprar</button>
+        </div>
+
+    </div>
+
+    <div class="compras">
+
+        <h2>Mis compras</h2>
+
+        <div id="lista">
+            Todavía no has comprado nada.
+        </div>
+
+        <h3>Total: $<span id="total">0</span></h3>
+
+        <button class="vaciar" onclick="vaciarCarrito()">
+            Vaciar carrito
+        </button>
+
+    </div>
+
+    <div class="informacion">
+        <h2>Información de la tienda</h2>
+        <p>Bienvenidos a Tienda Tecno.</p>
+        <p>Vendemos productos tecnológicos.</p>
+        <p>Contacto: 320887377373</p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
